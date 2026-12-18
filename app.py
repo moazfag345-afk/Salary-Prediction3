@@ -54,8 +54,6 @@ company_size = st.selectbox(
     ["Startup", "Small", "Medium", "Large", "Enterprise"]
 )
 
-location = st.text_input("Location", "Egypt")
-
 remote_work = st.selectbox(
     "Remote Work",
     ["Yes", "No", "Hybrid"]
@@ -77,7 +75,6 @@ if st.button("Predict Salary", use_container_width=True):
         "experience_years": experience_years,
         "education_level": education_level,
         "skills_count": skills_count,
-        "industry": industry,
         "company_size": company_size,
         "location": location,
         "remote_work": remote_work,
