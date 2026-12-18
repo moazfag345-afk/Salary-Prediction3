@@ -1,5 +1,7 @@
 # Salary-Prediction3
 Salary Prediction using Machine Learning
+
+
 ## project overview
 
 This project aims to predict employee salaries using Machine Learning such as:
@@ -20,6 +22,7 @@ Apply encoding and feature scaling.
 Train and evaluate Machine Learning models.
 Build an interactive web application using Streamlit
 
+
 ## Used Dataset
 
 It includes features such as:
@@ -30,11 +33,12 @@ Location
 Remote Work
 Company Size
 
-##Target Variable: Salary
+Target Variable: Salary
 
 
 
-##source of data--->kaggle
+## source of data
+kaggel ---->>https://www.kaggle.com/datasets/hosan707/job-salary-prediction-dataset
 
 
 
@@ -59,6 +63,14 @@ Mean Absolute Error (MAE)--->5905.590331308897
 Mean Squared Error (MSE)--->56907176.38865969
 R² Score ---->0.9556217086778251
 
+
+
+## Live Dimo streamlt 
+https://salary-prediction3-snlizusajrr5bmcxdwzmnc.streamlit.app/#salary-prediction
+
+
+
+ 
 ## How to Run the Project
 https://github.com/moazfag345-afk/Salary-Prediction-ML.git
 Install Dependencies::pip install -r requirements.txt
