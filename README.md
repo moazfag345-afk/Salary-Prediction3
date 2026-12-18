@@ -79,8 +79,6 @@ Salary Prediction using Machine Learning
 -Pandas
 
 
--NumPy
-
 
 -Matplotlib
 
