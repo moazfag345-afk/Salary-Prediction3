@@ -47,8 +47,6 @@ skills_count = st.number_input(
     value=5
 )
 
-industry = st.text_input("Industry", "Technology")
-
 company_size = st.selectbox(
     "Company Size",
     ["Startup", "Small", "Medium", "Large", "Enterprise"]
