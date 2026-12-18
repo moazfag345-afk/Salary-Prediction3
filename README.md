@@ -67,7 +67,7 @@ Salary Prediction using Machine Learning
 
 
 ## source of data
--kaggel ---->>https://www.kaggle.com/datasets/hosan707/job-salary-prediction-dataset
+-Kaggle ---->>https://www.kaggle.com/datasets/hosan707/job-salary-prediction-dataset
 
 
 
@@ -100,11 +100,10 @@ Salary Prediction using Machine Learning
 ## model
 
 
--Liner Regration
+-Linear Regression
 
 
-
-## Live Dimo streamlt 
+## Live Demo streamlt 
 
 
 -https://salary-prediction3-snlizusajrr5bmcxdwzmnc.streamlit.app/#salary-prediction
@@ -114,10 +113,8 @@ Salary Prediction using Machine Learning
  
 ## How to Run the Project
 
--https://github.com/moazfag345-afk/Salary-Prediction-ML.git
+git clone https://github.com/moazfag345-afk/Salary-Prediction3.git
 
+pip install -r requirements.txt
 
--Install Dependencies---->> pip install -r requirements.txt
-
-
--Run the Streamlit Application ---->> streamlit run app.py
+streamlit run app.py
