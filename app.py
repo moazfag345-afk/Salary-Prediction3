@@ -51,6 +51,11 @@ company_size = st.selectbox(
     "Company Size",
     ["Startup", "Small", "Medium", "Large", "Enterprise"]
 )
+location = st.selectbox(
+    "location",
+    ["Australia", "Canada", "Sweden",
+     "Remote","Singapore","USA","UK","India","Netherlands","Germany"]
+ )
 
 remote_work = st.selectbox(
     "Remote Work",
