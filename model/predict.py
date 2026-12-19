@@ -5,7 +5,7 @@ from .preprocess import preprocess_data
 
 MODEL_PATH = Path(__file__).parent / "salary_model.pkl"
 
-TEST_MAE = 11390
+TEST_MAE = 5905.59
 
 model = joblib.load(MODEL_PATH)
 
