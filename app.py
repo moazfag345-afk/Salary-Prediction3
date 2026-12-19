@@ -26,7 +26,7 @@ job_title = st.selectbox(
 experience_years = st.number_input(
     "Years of Experience",
     min_value=0,
-    max_value=60,
+    max_value=30,
     value=3
 )
 
@@ -38,7 +38,7 @@ education_level = st.selectbox(
 skills_count = st.number_input(
     "Number of Skills",
     min_value=1,
-    max_value=50,
+    max_value=20,
     value=5
 )
 
